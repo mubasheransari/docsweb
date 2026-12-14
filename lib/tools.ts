@@ -1,0 +1,31 @@
+export type Cat = "Create" | "PDF" | "Images" | "Scan" | "Cards" | "Video" | "Text";
+export type Tool = { title: string; desc: string; href: string; cat: Cat; icon: string; color: string; tag?: string };
+export const CATS: { id: Cat | "All"; label: string }[] = [{ id: "All", label: "All tools" }, { id: "Create", label: "Create & edit" }, { id: "PDF", label: "PDF" }, { id: "Images", label: "Images" }, { id: "Scan", label: "Scan & OCR" }, { id: "Cards", label: "Cards" }, { id: "Video", label: "Video" }, { id: "Text", label: "Text" }];
+export const TOOLS: Tool[] = [
+  { title: "Invoice Generator", desc: "Fully customisable invoices — logo, columns, tax, amount in words — as PDF", href: "/tools/invoice-generator", cat: "Create", icon: "Receipt", color: "#0b3a8f", tag: "New look" },
+  { title: "Excel Editor", desc: "Create and edit spreadsheets with formulas, charts and .xlsx import/export", href: "/tools/excel-editor", cat: "Create", icon: "FileSpreadsheet", color: "#1d9a4f", tag: "New" },
+  { title: "Word Editor", desc: "Write and edit documents with table formulas; open and save .docx", href: "/tools/word-editor", cat: "Create", icon: "FileType", color: "#2f6fe4", tag: "New" },
+  { title: "Presentation Maker", desc: "Design slides with dynamic themes and colours; export to PowerPoint", href: "/tools/presentation-maker", cat: "Create", icon: "Presentation", color: "#ee7b2b", tag: "New" },
+  { title: "Text to PDF", desc: "Write or paste text and export a clean PDF", href: "/tools/text-to-pdf", cat: "Create", icon: "FileText", color: "#3b82f6" },
+  { title: "Edit, Sign & Redact PDF", desc: "Add text, highlight, draw, sign, fill forms and permanently redact", href: "/tools/pdf-editor", cat: "PDF", icon: "PenLine", color: "#14b8a6", tag: "New" },
+  { title: "Merge PDF", desc: "Combine multiple PDF files into one unified document", href: "/tools/merge-pdf", cat: "PDF", icon: "Combine", color: "#6366f1", tag: "Popular" },
+  { title: "Split PDF", desc: "Split by page range or every N pages", href: "/tools/split-pdf", cat: "PDF", icon: "Scissors", color: "#6366f1" },
+  { title: "Organize PDF", desc: "Rearrange, rotate, delete and add pages with drag and drop", href: "/tools/organize-pdf", cat: "PDF", icon: "LayoutGrid", color: "#6366f1" },
+  { title: "Rotate PDF", desc: "Rotate one or all pages in your PDF", href: "/tools/rotate-pdf", cat: "PDF", icon: "RotateCw", color: "#8b5cf6" },
+  { title: "Delete PDF Pages", desc: "Remove one or multiple pages from your PDF", href: "/tools/delete-pdf-pages", cat: "PDF", icon: "Trash2", color: "#8b5cf6" },
+  { title: "Extract PDF Pages", desc: "Pick only the pages you need from a PDF", href: "/tools/extract-pdf-pages", cat: "PDF", icon: "FileOutput", color: "#8b5cf6" },
+  { title: "Compress PDF", desc: "Reduce the size of your PDF with adjustable quality", href: "/tools/compress-pdf", cat: "PDF", icon: "Minimize2", color: "#e5484d" },
+  { title: "Watermark & Page Numbers", desc: "Add a watermark, page numbers, header or footer", href: "/tools/watermark-pdf", cat: "PDF", icon: "Stamp", color: "#14b8a6" },
+  { title: "PDF to JPG / PNG", desc: "Save every PDF page as a high-quality image", href: "/tools/pdf-to-jpg", cat: "PDF", icon: "Image", color: "#f5b740" },
+  { title: "JPG to PDF", desc: "Transform JPG, PNG, WebP and BMP images into a PDF", href: "/tools/jpg-to-pdf", cat: "PDF", icon: "ImagePlus", color: "#f5b740" },
+  { title: "PDF to Word", desc: "Extract the text of a PDF into an editable .docx", href: "/tools/pdf-to-word", cat: "PDF", icon: "FileType", color: "#2f6fe4" },
+  { title: "Document Scanner", desc: "Camera or photo → flat, clean scan with auto edge detection, multi-page PDF", href: "/tools/document-scanner", cat: "Scan", icon: "ScanLine", color: "#1f5eff", tag: "New" },
+  { title: "Image to Text (OCR)", desc: "Extract text from photos and scans in 9 languages incl. Urdu", href: "/tools/image-to-text", cat: "Scan", icon: "ScanText", color: "#e5484d", tag: "New" },
+  { title: "Bulk Background Remover", desc: "Remove backgrounds from many images at once with on-device AI", href: "/tools/background-remover", cat: "Images", icon: "Eraser", color: "#a855f7", tag: "New" },
+  { title: "Photo Editor", desc: "Pro adjustments, filters, crop, straighten, text and drawing", href: "/tools/image-editor", cat: "Images", icon: "SlidersHorizontal", color: "#ec4899", tag: "New" },
+  { title: "Image Compressor", desc: "Reduce image file size in your browser", href: "/tools/image-compressor", cat: "Images", icon: "Minimize2", color: "#f59e0b" },
+  { title: "Wedding Card Maker", desc: "Nikah, Mehndi, Walima & wedding invitations with dynamic designs and colours", href: "/tools/wedding-card-maker", cat: "Cards", icon: "Heart", color: "#e11d48", tag: "New" },
+  { title: "Invitation Card Maker", desc: "Birthday, baby shower, corporate, Eid and party invitations", href: "/tools/invitation-card-maker", cat: "Cards", icon: "PartyPopper", color: "#f97316", tag: "New" },
+  { title: "Social Video Downloader", desc: "Download public Instagram, Facebook and X (Twitter) videos from a link", href: "/tools/video-downloader", cat: "Video", icon: "Download", color: "#4f46e5", tag: "Server" },
+  { title: "Word Counter", desc: "Count words, characters, sentences and reading time", href: "/tools/word-counter", cat: "Text", icon: "Type", color: "#64748b" },
+];
